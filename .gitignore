@@ -1,0 +1,23 @@
+# Ressearch dataset
+/data/raw/
+/data/processed/
+/data/systhtic/
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+
+# Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Model artifacts
+/models/
+*.pkl
+*joblib
+*.safetensors
+
+# Credentials
+.env
+.env.*  
