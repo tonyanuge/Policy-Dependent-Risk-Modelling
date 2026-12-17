@@ -1,7 +1,8 @@
-# Ressearch dataset
+# Research datasets
 /data/raw/
 /data/processed/
 /data/systhtic/
+/data/synthetic/
 *.sqlite
 *.sqlite3
 *.db
@@ -11,13 +12,14 @@
 .venv/
 __pycache__/
 .ipynb_checkpoints/
+.pytest_cache/
 
 # Model artifacts
 /models/
 *.pkl
-*joblib
+*.joblib
 *.safetensors
 
 # Credentials
 .env
-.env.*  
+.env.*
